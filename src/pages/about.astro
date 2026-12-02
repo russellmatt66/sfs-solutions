@@ -3,23 +3,159 @@ import Base from '../layouts/Base.astro';
 ---
 
 <Base title="About">
+
   <div class="eyebrow">Company</div>
+
   <h1>About SFS Solutions</h1>
+
   <p class="lead">
-    An independent Virginia-based research and engineering company working at the intersection of
-    mathematical physics and computational performance.
+    Shear Flow Stabilized Solutions is an independent Virginia-based
+    research and engineering company working at the intersection of
+    shear-flow stabilized Z-pinch plasma physics and high-performance computational science.
   </p>
+
+  <p class="lead">
+    Our work focuses on the analytic Kadomtsev stable shear-flow
+    stabilized Z-pinches that were discovered by our founder and
+    chief scientist, Matt Russell, while he was coming up with novel problems in physics that frontier AI models coudn't solve.
+  </p>
+
+  <p class="lead">
+    These frontier models struggled with infinitely long cylinder problems involving the Bennett Pinch, 
+    so one time they occasioned to swap the physics around in order to meet a tight deadline. 
+    After further investigation, they determined that this process can be used to create a Kadomtsev stable 
+    shear-flow stabilized Z-pinch equilibrium based on an enhanced thermodynamic gradient.      
+  </p>
+
+  <a href="https://bennettmuseum.pages.dev/" target="_blank" rel="noopener noreferrer">
+    Digital exhibit displaying an overview of the theory and accurate quantitative results to real plasmas produced using experimental data   
+  </a>
+  <br> 
+  <br>
+  <a href="https://russellmatt66.github.io/documents/kadomtsev_stability.pdf" target="_blank" rel="noopener noreferrer">
+    Work on the Kadomtsev stable, shear-flow stabilized Z-pinch in peer review at Physics of Plasmas
+  </a>
+
+  <br>
+  <br>
+  <a href="https://russellmatt66.github.io/phys/2026-10-11_bv_popdraft" target="_blank" rel="noopener noreferrer">
+    Work on the quantitative experimental results in peer review at Journal of Plasma Physics
+  </a>
+  
+
   <section class="prose">
+
     <h2>Our mission</h2>
+
     <p>
-      Develop physically grounded models and efficient computational tools for challenging
-      scientific and engineering problems.
+      Towards the end of his undergraduate studies in Physics at Santa Clara University, where he studied the application of sawtooth pulses for barrier decoupling in exchange-coupled double quantum dots under Dr. Guy Ramon,   
+      Matt Russell was offered a pilot contract by Captain Anthony Silvestro of the U.S. Marine Corps Recruiting Station San Jose 
+      because of his 20/15 vision that his part-Filipino maternal grandfather, James Trent, passed onto him. 
     </p>
-    <h2>Founder</h2>
+
     <p>
-      Founded by Matt Russell, with a background in magnetohydrodynamics, aerospace engineering and
-      GPU-accelerated scientific computing.
+      However, at the same time he was also offered admission to graduate study at the University of Washington, 
+      and knew at the time that he did not have the strength to make it through the Marine Corps pipeline. 
+      Nevertheless, national defense remains at the core of Shear Flow Stabilized Solution's mission, 
+      and is central to the nature of the shear-flow stabilized Z-pinch research that we engage in.    
     </p>
-    <!-- Add biography, credentials and company history here. -->
+
   </section>
+
+  <section>
+
+    <h2>Founder</h2>
+
+    <div class="founder">
+
+      <img
+        class="founder-photo"
+        src="/images/cheesin.jpeg"
+        alt="Matt Russell, Founder and Chief Scientist"
+      />
+
+      <div class="founder-bio">
+
+        <h3>Matt Russell</h3>
+
+        <p class="founder-title">
+          Founder & Chief Scientist
+        </p>
+
+        <p>
+          SFS Solutions, LLC was founded by Matt Russell, who has a background in
+          shear-flow stabilized Z-pinches, magnetohydrodynamics, high-performance computing, and
+          GPU-accelerated scientific computing. 
+          He has a Master's degree in Aeronautics & Astronautics from the University of Washington 
+          with a concentration in Plasma Physics where he studied under Uri Shumlak, who is the Chief Scientist of Zap Energy,
+          and the discoverer of the shear-flow stabilization mechanism. 
+        </p>
+
+        <p>
+          While part of Uri Shumlak's Computational Plasma Dynamics Lab, he won a competition in HPC to parallelize a covariance matrix
+          computation on UW HYAK Klone using 80 Ice Lake cores, achieving first place out of a field of over a hundred peers at one of the best computer science schools in the world with a performance of ~8.3 TFlops. 
+        </p>
+
+        <p>
+          Beyond investigations into shear-flow stabilized Z-pinch plasma science for national defense applications, and serving America, 
+          Matt Russell enjoys training in the gym for strength and vertical jump in order to become a better basketball player. 
+          When he is healthy he can dunk a tennis ball, and accurately shoot a basketball from the logo. His favorite lifts are the squat, power clean, and wide-grip pullup 
+          as the fixed angle of shoulder abduction results in more recruitment overall compared to a narrow-grip where force production is offloaded to the elbow flexors.   
+        </p>
+        <p>
+          His training shenanigans can be found on Instagram: @navier.strokes which is aptly named
+          because the cubic pureflow Bennett-Shumlak-Hartman vortex is a solution to force-free Navier-Stokes on the loci r = 3C, and z = 0. 
+        </p>
+
+        <!-- Add biography, credentials and company history here. -->
+
+      </div>
+
+    </div>
+
+  </section>
+
 </Base>
+
+<style>
+
+  .founder {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    align-items: start;
+    gap: 36px;
+  }
+
+  .founder-photo {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+  }
+
+  .founder-bio h3 {
+    font-size: 28px;
+    margin-bottom: 6px;
+  }
+
+  .founder-title {
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: 760px) {
+
+    .founder {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .founder-photo {
+      max-width: 280px;
+    }
+
+  }
+
+</style>

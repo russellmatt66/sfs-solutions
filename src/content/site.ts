@@ -5,6 +5,7 @@ export const site = {
   location: 'Virginia, United States',
   museum: 'https://bennettmuseum.pages.dev/',
   github: 'https://github.com/russellmatt66/imhd-CUDA',
+  bv: 'https://github.com/russellmatt66/Bennett-Vorticity'
 };
 export const nav = [
   ['Home', '/'],
