@@ -1,2 +1,8 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({ output: 'static' });
+import sitemap from '@astrojs/sitemap';
+
+export default defineConfig({
+  site: 'https://sfs-solutions.russellmatt66.workers.dev',
+  output: 'static',
+  integrations: [sitemap()]
+});
