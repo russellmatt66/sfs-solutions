@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../content/site';
+---
+
+<Base title="Projects">
+  <div class="eyebrow">Technical portfolio</div>
+  <h1>Selected projects</h1>
+  <p class="lead">Explore software and scientific work developed by the founder.</p>
+  <section class="grid">
+    <article class="panel">
+      <div class="eyebrow">Open-source software</div>
+      <h3>imhd-CUDA</h3>
+      <p>GPU-accelerated three-dimensional ideal magnetohydrodynamic simulation software.</p>
+      <a href={site.github}>View source code →</a>
+    </article>
+    <article class="panel">
+      <div class="eyebrow">Scientific exhibit</div>
+      <h3>Bennett Vortex Digital Museum</h3>
+      <p>
+        An online exposition of shear-flow stabilized plasma physics, analytical equilibria and
+        experimental comparisons.
+      </p>
+      <a href={site.museum}>Visit exhibit →</a>
+    </article>
+  </section>
+  <!-- Add further projects, screenshots and results here. -->
+</Base>

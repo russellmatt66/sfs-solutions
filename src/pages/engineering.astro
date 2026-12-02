@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Engineering">
+  <div class="eyebrow">Contract engineering</div>
+  <h1>Software built for performance.</h1>
+  <p class="lead">
+    Scientific and technical software development, with an emphasis on efficient algorithms and
+    hardware-aware implementation.
+  </p>
+  <section>
+    <h2>Capabilities</h2>
+    <div class="grid">
+      {[
+        [
+          'GPU acceleration',
+          'CUDA development, parallel algorithms and GPU-oriented optimization.',
+        ],
+        ['High-performance C++', 'Native software, numerical kernels and performance analysis.'],
+        [
+          'Scientific computing',
+          'Numerical methods, simulation software and computational workflows.',
+        ],
+        ['Research software', 'Scientific prototyping, data analysis and visualization.'],
+      ].map(([name, desc]) => (
+        <article class="panel">
+          <h3>{name}</h3>
+          <p>{desc}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+  <section>
+    <h2>Discuss your project</h2>
+    <p>Tell us about your technical requirements, performance goals and project scope.</p>
+    <a class="button" href="/contact/">
+      Request a consultation
+    </a>
+    <!-- Add benchmarks, case studies and engagement models here. -->
+  </section>
+</Base>

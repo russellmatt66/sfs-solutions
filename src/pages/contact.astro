@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../content/site';
+---
+
+<Base title="Contact">
+  <div class="eyebrow">Business inquiries</div>
+  <h1>Let's discuss your project.</h1>
+  <p class="lead">
+    We welcome inquiries about high-performance CPU & GPU software engineering, collaboration on the study of shear-flow stabilized magnetohydrodynamic vortices, and sponsored R&D.
+  </p>
+  <section class="grid">
+    <article class="panel">
+      <h3>Contact information</h3>
+      <p>
+        {site.name}
+        <br />
+        {site.location}
+      </p>
+      {site.email ? (
+        <a class="button" href={`mailto:${site.email}`}>
+          Email us
+        </a>
+      ) : (
+        <p>Business email coming soon.</p>
+      )}
+    </article>
+    <article class="panel">
+      <h3>What to include</h3>
+      <p>
+        A brief description of your project, technical objectives, anticipated timeline and any
+        relevant constraints.
+      </p>
+      <p>
+        Please do not send confidential or controlled technical information in an initial inquiry.
+      </p>
+    </article>
+  </section>
+</Base>

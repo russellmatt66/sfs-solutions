@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../content/site';
+---
+
+<Base title="Research">
+  <div class="eyebrow">Scientific R&D</div>
+  <h1>Plasma physics and magnetohydrodynamics</h1>
+  <p class="lead">
+    Our research investigates shear-flow stabilized Z-pinch equilibria and their potential relevance
+    to experimental plasma systems.
+  </p>
+  <section class="grid">
+    <article class="panel">
+      <h3>Bennett vortices</h3>
+      <p>
+        Analytical equilibrium research, including a proposed Kadomtsev-stable, shear-flow
+        stabilized Z-pinch equilibrium.
+      </p>
+    </article>
+    <article class="panel">
+      <h3>Experimental comparisons</h3>
+      <p>
+        Quantitative reconstruction of measured plasma profiles and investigation of model
+        applicability.
+      </p>
+    </article>
+    <article class="panel">
+      <h3>Numerical validation</h3>
+      <p>Computational investigations of equilibrium behavior and stability.</p>
+    </article>
+  </section>
+  <section>
+    <h2>Explore the research</h2>
+    <p>
+      The Bennett Vortex Digital Museum provides a dedicated exposition of the underlying physics.
+    </p>
+    <a class="button secondary" href={site.museum}>
+      Visit the digital museum
+    </a>
+    <!-- Add publications, figures, quantitative results and validation limitations here. -->
+  </section>
+</Base>
