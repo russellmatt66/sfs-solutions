@@ -57,6 +57,14 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
         </div>
       </div>
     </footer>
+    <!-- Cloudflare Web Analytics -->
+    <script 
+        is:inline
+        type='module' 
+        src='https://static.cloudflareinsights.com/beacon.min.js' 
+        data-cf-beacon='{"token": "ebeabd36ac594056b6fe37a2aaadcf31"}'>
+    </script>
+    <!-- End Cloudflare Web Analytics -->
   </body>
 </html>
 <style is:global>
